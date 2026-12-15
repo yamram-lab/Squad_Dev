@@ -1,0 +1,7 @@
+{
+  "schema": "squad-config/v1",
+  "stateBackend": "local",
+  "owner": "Yossi_Amram",
+  "project": "Squad_Dev",
+  "defaultModel": "auto"
+}

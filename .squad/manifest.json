@@ -1,0 +1,31 @@
+{
+  "schema": "squad-team/v1",
+  "name": "Squad Dev",
+  "stateBackend": "local",
+  "owner": "Yossi_Amram",
+  "created": "2026-12-13T23:54:51.682+02:00",
+  "members": [
+    "lead",
+    "frontend",
+    "backend",
+    "data",
+    "desktop",
+    "mobile",
+    "business-tools",
+    "python-automation",
+    "developer-test",
+    "security",
+    "devops-release",
+    "ai-technology-researcher",
+    "product-manager",
+    "ai-engineer",
+    "ux-designer",
+    "data-evaluation"
+  ],
+  "support": [
+    "scribe",
+    "ralph",
+    "rai",
+    "fact-checker"
+  ]
+}

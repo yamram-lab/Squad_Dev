@@ -1,0 +1,84 @@
+{
+  "assignment_cast_snapshots": {
+    "descriptive-r1-2026-12-13T23-54-51-682plus-02-00": {
+      "created_at": "2026-12-13T23:54:51.682+02:00",
+      "agents": [
+        "lead",
+        "frontend",
+        "backend",
+        "data",
+        "desktop",
+        "mobile",
+        "business-tools",
+        "python-automation",
+        "developer-test",
+        "security",
+        "devops-release"
+      ],
+      "universe": "descriptive"
+    },
+    "cli-cast-r2-2026-12-15T21:02:24.613Z": {
+      "created_at": "2026-12-15T21:02:24.613Z",
+      "agents": [
+        "ai-technology-researcher"
+      ],
+      "universe": "cli-cast"
+    },
+    "cli-cast-r3-2026-12-15T21:10:52.937Z": {
+      "created_at": "2026-12-15T21:10:52.937Z",
+      "agents": [
+        "product-manager"
+      ],
+      "universe": "cli-cast"
+    },
+    "cli-cast-r4-2026-12-15T21:10:53.113Z": {
+      "created_at": "2026-12-15T21:10:53.113Z",
+      "agents": [
+        "ai-engineer"
+      ],
+      "universe": "cli-cast"
+    },
+    "cli-cast-r5-2026-12-15T21:10:53.361Z": {
+      "created_at": "2026-12-15T21:10:53.361Z",
+      "agents": [
+        "ux-designer"
+      ],
+      "universe": "cli-cast"
+    },
+    "cli-cast-r6-2026-12-15T21:10:53.566Z": {
+      "created_at": "2026-12-15T21:10:53.566Z",
+      "agents": [
+        "data-evaluation"
+      ],
+      "universe": "cli-cast"
+    }
+  },
+  "universe_usage_history": [
+    {
+      "universe": "descriptive",
+      "used_at": "2026-12-13T23:54:51.682+02:00"
+    },
+    {
+      "universe": "cli-cast",
+      "used_at": "2026-12-15T21:02:24.613Z"
+    },
+    {
+      "universe": "cli-cast",
+      "used_at": "2026-12-15T21:10:52.937Z"
+    },
+    {
+      "universe": "cli-cast",
+      "used_at": "2026-12-15T21:10:53.113Z"
+    },
+    {
+      "universe": "cli-cast",
+      "used_at": "2026-12-15T21:10:53.361Z"
+    },
+    {
+      "universe": "cli-cast",
+      "used_at": "2026-12-15T21:10:53.566Z"
+    }
+  ],
+  "transaction_id": "8f8a76ef-94cb-48fa-bbd3-52de3694c68c",
+  "registry_revision": 6
+}

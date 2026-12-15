@@ -1,0 +1,8 @@
+.squad/decisions.md merge=union
+.squad/decisions/inbox/*.md merge=union
+.squad/agents/*/history.md merge=union
+.squad/rai/audit-trail.md merge=union
+.squad/fact-checker/audit-trail.md merge=union
+.squad/casting/registry.json merge=ours
+.squad/casting/history.json merge=ours
+.squad/casting/registry-history.commit.json merge=ours

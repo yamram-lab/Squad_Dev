@@ -1,0 +1,153 @@
+{
+  "schema": "squad-agent-provenance/v1",
+  "schema_version": 1,
+  "revision": 6,
+  "generated_at": "2026-12-15T21:10:53.566Z",
+  "agents": {
+    "lead": {
+      "display_name": "Lead",
+      "persistent_name": "Lead",
+      "role": "Technical Lead / Architect",
+      "universe": "descriptive",
+      "status": "active",
+      "created_at": "2026-12-13T23:54:51.682+02:00",
+      "updated_at": "2026-12-13T23:54:51.682+02:00"
+    },
+    "frontend": {
+      "display_name": "Frontend",
+      "persistent_name": "Frontend",
+      "role": "Frontend Developer",
+      "universe": "descriptive",
+      "status": "active",
+      "created_at": "2026-12-13T23:54:51.682+02:00",
+      "updated_at": "2026-12-13T23:54:51.682+02:00"
+    },
+    "backend": {
+      "display_name": "Backend",
+      "persistent_name": "Backend",
+      "role": "Backend / API Developer",
+      "universe": "descriptive",
+      "status": "active",
+      "created_at": "2026-12-13T23:54:51.682+02:00",
+      "updated_at": "2026-12-13T23:54:51.682+02:00"
+    },
+    "data": {
+      "display_name": "Data",
+      "persistent_name": "Data",
+      "role": "Data Engineer",
+      "universe": "descriptive",
+      "status": "active",
+      "created_at": "2026-12-13T23:54:51.682+02:00",
+      "updated_at": "2026-12-13T23:54:51.682+02:00"
+    },
+    "desktop": {
+      "display_name": "Desktop",
+      "persistent_name": "Desktop",
+      "role": "Desktop Engineer",
+      "universe": "descriptive",
+      "status": "active",
+      "created_at": "2026-12-13T23:54:51.682+02:00",
+      "updated_at": "2026-12-13T23:54:51.682+02:00"
+    },
+    "mobile": {
+      "display_name": "Mobile",
+      "persistent_name": "Mobile",
+      "role": "Mobile Engineer",
+      "universe": "descriptive",
+      "status": "active",
+      "created_at": "2026-12-13T23:54:51.682+02:00",
+      "updated_at": "2026-12-13T23:54:51.682+02:00"
+    },
+    "business-tools": {
+      "display_name": "Business Tools",
+      "persistent_name": "Business Tools",
+      "role": "Business Tools Developer",
+      "universe": "descriptive",
+      "status": "active",
+      "created_at": "2026-12-13T23:54:51.682+02:00",
+      "updated_at": "2026-12-13T23:54:51.682+02:00"
+    },
+    "python-automation": {
+      "display_name": "Python Automation",
+      "persistent_name": "Python Automation",
+      "role": "Python / CLI Automation Engineer",
+      "universe": "descriptive",
+      "status": "active",
+      "created_at": "2026-12-13T23:54:51.682+02:00",
+      "updated_at": "2026-12-13T23:54:51.682+02:00"
+    },
+    "developer-test": {
+      "display_name": "Developer Test",
+      "persistent_name": "Developer Test",
+      "role": "Developer Test Engineer",
+      "universe": "descriptive",
+      "status": "active",
+      "created_at": "2026-12-13T23:54:51.682+02:00",
+      "updated_at": "2026-12-13T23:54:51.682+02:00"
+    },
+    "security": {
+      "display_name": "Security",
+      "persistent_name": "Security",
+      "role": "Security Engineer",
+      "universe": "descriptive",
+      "status": "active",
+      "created_at": "2026-12-13T23:54:51.682+02:00",
+      "updated_at": "2026-12-13T23:54:51.682+02:00"
+    },
+    "devops-release": {
+      "display_name": "DevOps Release",
+      "persistent_name": "DevOps Release",
+      "role": "DevOps / Release Engineer",
+      "universe": "descriptive",
+      "status": "active",
+      "created_at": "2026-12-13T23:54:51.682+02:00",
+      "updated_at": "2026-12-13T23:54:51.682+02:00"
+    },
+    "ai-technology-researcher": {
+      "display_name": "AI & Technology Researcher",
+      "persistent_name": "AI & Technology Researcher",
+      "role": "AI & Technology Researcher",
+      "universe": "cli-cast",
+      "status": "active",
+      "created_at": "2026-12-15T21:02:24.613Z",
+      "updated_at": "2026-12-15T21:02:24.613Z"
+    },
+    "product-manager": {
+      "display_name": "Product Manager",
+      "persistent_name": "Product Manager",
+      "role": "Product Manager / Product Owner",
+      "universe": "cli-cast",
+      "status": "active",
+      "created_at": "2026-12-15T21:10:52.937Z",
+      "updated_at": "2026-12-15T21:10:52.937Z"
+    },
+    "ai-engineer": {
+      "display_name": "AI Engineer",
+      "persistent_name": "AI Engineer",
+      "role": "AI / Agentic Systems Engineer",
+      "universe": "cli-cast",
+      "status": "active",
+      "created_at": "2026-12-15T21:10:53.113Z",
+      "updated_at": "2026-12-15T21:10:53.113Z"
+    },
+    "ux-designer": {
+      "display_name": "UX Designer",
+      "persistent_name": "UX Designer",
+      "role": "UI/UX Designer",
+      "universe": "cli-cast",
+      "status": "active",
+      "created_at": "2026-12-15T21:10:53.361Z",
+      "updated_at": "2026-12-15T21:10:53.361Z"
+    },
+    "data-evaluation": {
+      "display_name": "Data Evaluation",
+      "persistent_name": "Data Evaluation",
+      "role": "Data / Evaluation Engineer",
+      "universe": "cli-cast",
+      "status": "active",
+      "created_at": "2026-12-15T21:10:53.566Z",
+      "updated_at": "2026-12-15T21:10:53.566Z"
+    }
+  },
+  "transaction_id": "8f8a76ef-94cb-48fa-bbd3-52de3694c68c"
+}
